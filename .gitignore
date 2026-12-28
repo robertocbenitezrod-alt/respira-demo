@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Datos de origen que NO se publican (bases por réplica, modelos de simulación, registros)
+datos_privados/
+*.spfx
+*.xlsx

@@ -1,0 +1,12 @@
+,Importancia_%
+rho_camas,74.0
+rho_urg,9.8
+NumCamasA,6.3
+exc_camas,4.1
+FactorDemanda,2.0
+rho_triage,1.8
+rho_vent,0.9
+NumVentiladoresA,0.5
+NumEnfermerasTriage,0.3
+NumDoctoresTriage,0.3
+NumDoctoresUrgencias,0.2

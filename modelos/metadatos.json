@@ -1,0 +1,101 @@
+{
+  "xgboost_hiperparametros": {
+    "n_estimators": 829,
+    "learning_rate": 0.0324,
+    "max_depth": 2,
+    "min_child_weight": 7,
+    "subsample": 0.5618,
+    "colsample_bytree": 0.8997
+  },
+  "m1": {
+    "variables": [
+      "FactorDemanda",
+      "NumCamasA",
+      "NumVentiladoresA",
+      "NumDoctoresUrgencias",
+      "NumDoctoresTriage",
+      "NumEnfermerasTriage",
+      "rho_camas",
+      "rho_urg",
+      "rho_vent",
+      "rho_triage",
+      "exc_camas"
+    ],
+    "r2_prueba_reentrenado": 0.967,
+    "rangos": {
+      "FactorDemanda": [
+        1.0,
+        5.0
+      ],
+      "NumCamasA": [
+        31,
+        126
+      ],
+      "NumVentiladoresA": [
+        3,
+        30
+      ],
+      "NumDoctoresUrgencias": [
+        1,
+        3
+      ],
+      "NumDoctoresTriage": [
+        1,
+        3
+      ],
+      "NumEnfermerasTriage": [
+        2,
+        6
+      ]
+    },
+    "pico_ventiladores_por_factor": 6.22
+  },
+  "m2": {
+    "variables": [
+      "FactorPico",
+      "NumCamasA",
+      "NumVentiladoresA",
+      "NumDoctoresUrgencias",
+      "rho_camas",
+      "exc_camas",
+      "rho_vent",
+      "rho_urg"
+    ],
+    "r2_prueba_reentrenado": 0.975,
+    "rangos": {
+      "FactorPico": [
+        1.0,
+        5.0
+      ],
+      "NumCamasA": [
+        41,
+        126
+      ],
+      "NumVentiladoresA": [
+        3,
+        30
+      ],
+      "NumDoctoresUrgencias": [
+        1,
+        3
+      ]
+    },
+    "logistica_log_rho": {
+      "saturar": [
+        -0.7230910775454085,
+        7.648239918050116
+      ],
+      "no_recuperarse": [
+        -4.998564612936035,
+        7.670268766049383
+      ]
+    }
+  },
+  "configuracion_base": {
+    "NumCamasA": 126,
+    "NumVentiladoresA": 30,
+    "NumDoctoresUrgencias": 1,
+    "NumDoctoresTriage": 2,
+    "NumEnfermerasTriage": 4
+  }
+}

@@ -1,0 +1,8 @@
+FactorDemanda,Camas,Ventiladores,MedicosGenerales,MedicosTriage,EnfermerasTriage,CostoRelativo,ResilienciaPredicha,Cumple
+1.0,34,7,1,1,4,87,0.951,Sí
+1.5,57,10,1,1,2,111,0.951,Sí
+2.0,70,13,1,1,2,133,0.965,Sí
+2.5,74,16,1,1,2,146,0.953,Sí
+3.0,94,19,1,1,2,175,0.95,Sí
+3.5,104,22,2,1,2,202,0.957,Sí
+4.0,119,25,2,1,2,226,0.962,Sí
