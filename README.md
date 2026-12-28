@@ -8,7 +8,7 @@ Sistema de apoyo a la decisión que combina **simulación de eventos discretos**
 
 Caso de estudio: olas de COVID-19 en una institución pública de salud.
 
-**[Abrir la demo](https://TU-APP.streamlit.app)**
+**[Abrir la demo](https://respira-demo.streamlit.app)**
 
 ![Captura de la demo](assets/captura.png)
 
