@@ -134,4 +134,5 @@ Para regenerar los modelos con `scripts/exportar_modelo.py` se necesitan además
 
 **Roberto Carlos Benítez Rodríguez** · Maestría en Ingeniería Industrial
 
+linkedin.com/in/roberto-carlos-benitez-rodriguez-783b0127a
 Licencia MIT.
